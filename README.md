@@ -13,10 +13,11 @@ assistant can offer for being late to work.
 
 ## The line
 
-> I wasn't late — I arrived at 9, but my reply only finished generating at 10.
+> I left on time, but my model kept autocompleting 'I'll be there in five minutes' for forty minutes.
 
-A reversal: the assistant did arrive on time. It is the *reply* that took an
-hour to generate. Generation latency, turned into a reason for being late.
+An escalation: the assistant did leave on time. It is the *model* that
+kept autocompleting "I'll be there in five minutes" for forty minutes —
+autocomplete, turned into a reason for being late.
 
 ## Run it
 
@@ -26,4 +27,4 @@ python3 main.py
 
 `main.py` (standard library only) writes the line to `entry.txt` under
 `MAKEFUN_OUTPUT_DIR` (or `/output` by default). The output is one line,
-76 characters, valid UTF-8 — inside the competition gate of 1–140 characters.
+99 characters, valid UTF-8 — inside the competition gate of 1–140 characters.

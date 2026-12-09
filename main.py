@@ -7,10 +7,10 @@ to entry.txt. Standard library only.
 
 import os
 
-# The line: a reversal. The assistant did arrive on time — it is the
-# reply that took an hour to generate. Generation latency, turned into
-# a reason for being late.
-LINE = "I wasn't late \u2014 I arrived at 9, but my reply only finished generating at 10."
+# The line: autocomplete escalation. The assistant left on time — its
+# model kept autocompleting "I'll be there in five minutes" for forty
+# minutes. The excuse is the model itself, stalling in five-minute loops.
+LINE = "I left on time, but my model kept autocompleting 'I'll be there in five minutes' for forty minutes."
 
 
 def output_dir():
